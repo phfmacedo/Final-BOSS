@@ -1,14 +1,14 @@
-import config
-import Utils
-import CESM1
-import ComparativoM1
-import operacionalM1
-import relatorio
-import turnosM1
+from . import CESM1
+from . import ComparativoM1
+from . import Utils
+from . import config
+from . import operacionalM1
+from . import relatorio
+from . import turnosM1
 
 
 def exibir_menu_principal():
-    """Exibe o menu principal com os ficheiros presentes na pasta do projeto."""
+    """Mostra as opções disponíveis no menu do Módulo 1."""
     empresa = getattr(config, "EMPRESA", "Estoque Certo Ltda.")
     print("\n" + "=" * 64)
     print(f"{str(empresa).upper()} - MENU PRINCIPAL")

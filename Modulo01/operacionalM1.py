@@ -1,5 +1,5 @@
-import config
-from Utils import formatar_numero
+from . import config
+from .Utils import formatar_numero
 
 
 def calcular_capacidades_por_turno():

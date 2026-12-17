@@ -1,0 +1,4 @@
+RELATÓRIO DE ESTOQUE - ESTOQUE CERTO
+Gerado em: 16/12/2026 22:10
+------------------------------------------
+Código: 001 | Item: mouse | Qtd: 35

@@ -1,5 +1,5 @@
-import config
-from Utils import ler_inteiro, ler_opcao
+from . import config
+from .Utils import ler_inteiro, ler_opcao
 
 
 def selecionar_turnos_ativos():

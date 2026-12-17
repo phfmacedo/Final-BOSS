@@ -1,5 +1,5 @@
-import config
-from Utils import formatar_numero
+from . import config
+from .Utils import formatar_numero
 
 
 def simulacao_operacional(turnos_ativos, percentual_entrada, tabela_turnos):

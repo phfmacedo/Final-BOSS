@@ -1,12 +1,12 @@
 from datetime import datetime
 import json
 import os
-from CESM1 import simulacao_operacional, resultado_simulacao
-from ComparativoM1 import quadro_comparativo
-from operacionalM1 import calcular_capacidades_por_turno, exibir_tabela_turnos
-from turnosM1 import selecionar_turnos_ativos
-import config
-from Utils import formatar_numero, ler_float, ler_inteiro, ler_texto
+from .CESM1 import simulacao_operacional, resultado_simulacao
+from .ComparativoM1 import quadro_comparativo
+from .operacionalM1 import calcular_capacidades_por_turno, exibir_tabela_turnos
+from .turnosM1 import selecionar_turnos_ativos
+from . import config
+from .Utils import formatar_numero, ler_float, ler_inteiro, ler_texto
 
 
 def gerar_relatorio_operacional(resultado, formato):
