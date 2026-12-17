@@ -1,3 +1,4 @@
+# PEDRO MACEDO
 from . import config
 from .Utils import formatar_numero
 

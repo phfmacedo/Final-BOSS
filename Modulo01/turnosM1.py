@@ -1,3 +1,4 @@
+# PEDRO MACEDO
 from . import config
 from .Utils import ler_inteiro, ler_opcao
 

@@ -1,3 +1,4 @@
+# PEDRO MACEDO
 """
 Módulo de configurações e constantes do projeto Estoque Certo Ltda.
 """

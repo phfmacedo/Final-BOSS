@@ -1,3 +1,4 @@
+# PEDRO MACEDO
 def ler_inteiro(mensagem, minimo=None, maximo=None):
     """Lê um número inteiro, repetindo a pergunta até receber um valor válido."""
     while True:

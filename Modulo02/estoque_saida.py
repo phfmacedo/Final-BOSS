@@ -1,3 +1,4 @@
+# ISABELLA LIMA
 def registrar_saida(estoque, codigo, quantidade):
     """Valida e registra a retirada de um produto, devolvendo o estoque atualizado."""
     novo_estoque = {chave: valor.copy() for chave, valor in estoque.items()}

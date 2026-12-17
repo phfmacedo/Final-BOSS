@@ -1,3 +1,4 @@
+# ISABELLA LIMA
 def registrar_entrada(estoque, codigo, nome, quantidade):
     """Valida e registra a entrada de um produto, devolvendo o estoque atualizado."""
     novo_estoque = {chave: valor.copy() for chave, valor in estoque.items()}
